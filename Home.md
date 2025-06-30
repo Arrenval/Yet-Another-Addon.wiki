@@ -43,7 +43,7 @@ This works similarly to the Chest option, but as deforming legs is a lot simpler
 
 [image]
 
-_Backfaces_ lets you tag faces in edit mode by adding them to a vertex group. This vertex group will be read by the [exporter](https://github.com/Arrenval/Yet-Another-Addon/wiki/home#export) and automatically generate backfaces for you if you enable the option. If you don’t intend to generate them on export you can click CREATE to create the backfaces immediately. The faces that have been added to the group will also be assigned their own material in blender without backface culling to simulate how it would look ingame. If the mesh already has two materials this extra will not be added.
+_Backfaces_ lets you tag faces in edit mode by adding them to a vertex group. This vertex group will be read by the [exporter](https://github.com/Arrenval/Yet-Another-Addon/wiki#export) and automatically generate backfaces for you if you enable the option. If you don’t intend to generate them on export you can click CREATE to create the backfaces immediately. The faces that have been added to the group will also be assigned their own material in blender without backface culling to simulate how it would look ingame. If the mesh already has two materials this extra will not be added.
 
 _Modifiers_ give you an overview of the shape keys on the active object. You can select a shape key and a _Deform_ modifier from the dropdown to immediately apply this modifier to the selected shape key. If you want to keep the modifier after applying, enable the pin. The deform modifier list is based on the modifiers already on the mesh. Keep in mind that the _Mirror_ modifier does not work with this function. This makes it a lot easier to work with certain modifiers on a mesh with shape keys. _Data Transfer_ modifiers also have special handling in this menu. By default Blender only considers the active shape key when applying them, which is an issue when your mesh has a mix of several shape keys. This menu makes sure the transfer is always applied to the current mix of shape keys.
 
@@ -92,7 +92,7 @@ This is a simple menu for importing FBX or GLTF files. After importing your file
 
 
 ## Export
-This menu lets you choose what body part you are exporting as well as the sizes you want. The devkit’s exporter has a lot of checks and verifications to make sure the body meshes are exported as intended. As long as you work within the appropriate collection, everything should be handled for you. [Batch Export](https://github.com/Arrenval/Yet-Another-Addon/wiki/home#batch-export) will automatically toggle the collections for you, but you can hide specific objects yourself that you want the exporter to ignore. _Simple Export_ will export what is currently visible for you. Both will respect the settings you choose in _Advanced Options_, except _Body Names_, _Rue Export_ and _Subfolder_ which are exclusive to batch exporting.
+This menu lets you choose what body part you are exporting as well as the sizes you want. The devkit’s exporter has a lot of checks and verifications to make sure the body meshes are exported as intended. As long as you work within the appropriate collection, everything should be handled for you. [Batch Export](https://github.com/Arrenval/Yet-Another-Addon/wiki#batch-export) will automatically toggle the collections for you, but you can hide specific objects yourself that you want the exporter to ignore. _Simple Export_ will export what is currently visible for you. Both will respect the settings you choose in _Advanced Options_, except _Body Names_, _Rue Export_ and _Subfolder_ which are exclusive to batch exporting.
 
 [image]
 
@@ -104,9 +104,9 @@ Will export your currently visible scene to your selected export folder. Enter t
 ### Batch Export
 _Only available while working in the devkit._
 
-This will export specific collections based on what body part you have selected. Selecting _Chest_ will export anything visible in the _Chest_ collection. It will then export all valid combinations of the options you have selected. It will do so by applying the various shape keys on the controller meshes in each collection. If you want your gear to match these sizes you need to link them to the controller mesh via shape keys and drivers. The **Shapes** menu can do this for you.
+This will export specific collections based on what body part you have selected. Selecting _Chest_ will export anything visible in the _Chest_ collection. It will then export all valid combinations of the options you have selected. It will do so by applying the various shape keys on the controller meshes in each collection. If you want your gear to match these sizes you need to link them to the controller mesh via shape keys and drivers. The [Shapes](https://github.com/Arrenval/Yet-Another-Addon/wiki#shapes) menu can do this for you.
 
-A UI showing the progress will replace the export buttons. You can’t use Blender while this process is ongoing as Blender’s export operators freeze the UI. If the progress UI is stuck after an export finishes or fails, please go to the **Settings** menu in the _Overview_ and click _Reset Export_.
+A UI showing the progress will replace the export buttons. You can’t use Blender while this process is ongoing as Blender’s export operators freeze the UI. If the progress UI is stuck after an export finishes or fails, please go to the [Settings](https://github.com/Arrenval/Yet-Another-Devkit/wiki#settings) menu in the _Overview_ and click _Reset Export_.
 
 **Advanced Options**
 
@@ -135,7 +135,7 @@ Except when converting to MDL, if the Status ever gets stuck this is an indicato
   * If the check fails, please use the file browser to find your TT install and select ConsoleTools.exe.
 * Input the game path to the MDL you are replacing.
   * You can find this path by going to a model in TT and copying the path below the model viewport.
-* Select the location of your FBX files. The menu integrates directly with the export folder and any subfolder generated by **Batch Export**.
+* Select the location of your FBX files. The menu integrates directly with the export folder and any subfolder generated by [Batch Export](https://github.com/Arrenval/Yet-Another-Addon/wiki#batch-export).
 * Choose if you want to Create a new mod or Update an existing one.
 * You can either convert, pack or do both at the same time. The name of each option will be based on the file’s name.
 
